@@ -102,11 +102,7 @@ table {
 }
 
 caption {
-  padding-bottom: var(--space-m);
-  color: var(--color-wine);
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 600;
+  padding-bottom: var(--space-s);
   text-align: left;
 }
 

@@ -60,7 +60,7 @@ From the preview page: https://content.codecademy.com/courses/learn-html-tables/
 
 The reference puts `<h1>`, `<h2>` and `<h3>` headings inside table cells and uses a `<th colspan="2">` as the table title. That gives the page two `<h1>`s and breaks heading order. We use:
 
-- `<caption>` for "Wine Festival Schedule", styled to look like the white title bar
+- `<caption>` for "Wine Festival Schedule", with an `<h2>` inside it so the schedule shows up when navigating by headings
 - `<th scope="col">` for Time and Event, with no headings inside cells
 - plain text in `<td>` cells, styled with CSS
 - links or plain text in the footer instead of `<h3>` headings
@@ -115,6 +115,17 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 | White title bar made from a `<th colspan="2">` with a heading inside | Styled `<caption>` | Keeps the table semantic and the heading order correct |
 | Brown cell borders | Alternate row shading | Lighter look, still easy to follow a row |
 
+## Accessibility check
+
+Done in task 11.
+
+- **Lighthouse** (live site and branch): Accessibility 100, Best Practices 100, SEO 100, Performance 99.
+- **Headings:** `<h1>` page title, then `<h2>` "About the festival" and `<h2>` "Wine Festival Schedule" (inside the table caption). No levels skipped.
+- **Landmarks:** `<header>`, `<main>`, `<footer>`, plus a labelled `<section>` for the festival details. No content sits outside a landmark.
+- **Table:** its accessible name is "Wine Festival Schedule" (from the caption). Column headers use `scope="col"` and the times use `scope="row"`, so a screen reader reads each cell with its time and column.
+- **Keyboard:** the page has no links, buttons or form fields, so everything can be read without a mouse and there is nothing to get stuck on. A visible `:focus-visible` outline is ready for any links added later.
+- **Contrast:** every text pair passes WCAG AA (see "Design decisions").
+
 ## Requirements
 
 ### Codecademy requirements
@@ -133,11 +144,11 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 - [x] Design decisions are recorded in this plan
 - [x] Text colour contrast meets WCAG AA (at least 4.5:1 for normal text)
 - [x] Table uses `<caption>`, `<thead>`, `<tbody>`, and `scope` on header cells
-- [ ] Heading levels are in order (no skipped levels)
-- [ ] Page passes HTML validation
+- [x] Heading levels are in order (no skipped levels)
+- [x] Page passes HTML validation
 - [x] Table is readable on a phone screen
-- [ ] Page can be used with a keyboard only
-- [ ] Lighthouse accessibility score of 90 or higher
+- [x] Page can be used with a keyboard only
+- [x] Lighthouse accessibility score of 90 or higher
 
 ## Workflow
 
@@ -149,7 +160,7 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 
 ## Definition of Done
 
-- [ ] All requirements above are checked off
+- [x] All requirements above are checked off
 - [x] CI passes on `main`
 - [x] `main` is protected by a ruleset
 - [x] Site is live on GitHub Pages
