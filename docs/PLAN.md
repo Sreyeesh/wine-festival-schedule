@@ -164,7 +164,7 @@ Done in task 11.
 - [x] CI passes on `main`
 - [x] `main` is protected by a ruleset
 - [x] Site is live on GitHub Pages
-- [ ] README has a screenshot, the live link, the reference design next to the final design with the reasons for the changes, and a short summary of what was built and learned
+- [x] README has a screenshot, the live link, the reference design next to the final design with the reasons for the changes, and a short summary of what was built and learned
 
 ## Tasks
 
