@@ -31,15 +31,33 @@ Build a responsive web page that shows the schedule for the Annual Aguillar Fami
 
 ## Reference design notes
 
-Fill this in after studying the preview page.
+From the preview page: https://content.codecademy.com/courses/learn-html-tables/index.html
 
-- Table title or caption:
-- Columns:
+- Page header: "Annual Aguillar Family Wine Festival"
+- Table title or caption: "Wine Festival Schedule", shown as a white bar across the top of the table
+- Columns: Time, Event
 - Rows:
-- Cells that span rows or columns:
-- Colors:
-- Fonts:
-- Behavior on a narrow screen:
+  | Time | Event |
+  |------|-------|
+  | 12:00 PM | Welcome Reception |
+  | 01:00 PM | Storytelling & Tasting |
+  | 02:00 PM | Wine Luncheon |
+  | 03:00 PM | Aguillar Family Wines |
+  | 04:00 PM | Wine & Cheese Tasting |
+- Cells that span rows or columns: only the title, which spans both columns
+- Footer: three items in one line: Contact, Location, Privacy Policy
+- Colors: page background `#242f44` (dark navy), text white, borders and title text `#8c6b48` (brown), title bar background white
+- Fonts: Oswald (Google Fonts), sans-serif fallback; header cells and events in uppercase
+- Behavior on a narrow screen: not designed for it; columns are fixed at 150px and 300px, which is wider than a phone
+
+### Where we differ from the reference (on purpose)
+
+The reference puts `<h1>`, `<h2>` and `<h3>` headings inside table cells and uses a `<th colspan="2">` as the table title. That gives the page two `<h1>`s and breaks heading order. We use:
+
+- `<caption>` for "Wine Festival Schedule", styled to look like the white title bar
+- `<th scope="col">` for Time and Event, with no headings inside cells
+- plain text in `<td>` cells, styled with CSS to look like the reference
+- links or plain text in the footer instead of `<h3>` headings
 
 ## Requirements
 
