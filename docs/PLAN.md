@@ -125,7 +125,7 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 
 ### Portfolio extras
 
-- [ ] Each event shows its location
+- [x] Each event shows its location
 - [ ] Festival details section above the schedule
 - [ ] Page has a meta description and a favicon
 - [ ] Shared links show a preview (Open Graph title, description, image and URL)
