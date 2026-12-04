@@ -104,8 +104,9 @@ Each task becomes a GitHub issue and one short-lived branch.
 | 3 | Add Codecademy starter code | `feat/starter-code` | `feat:` |
 | 4 | Build table structure | `feat/schedule-table` | `feat:` |
 | 5 | Add schedule data | `feat/schedule-rows` | `feat:` |
-| 6 | Style the table | `style/table-layout` | `style:` |
-| 7 | Make the table responsive | `style/responsive-table` | `style:` |
-| 8 | Accessibility check and fixes | `fix/accessibility` | `fix:` |
-| 9 | Deploy to GitHub Pages | `ci/deploy-pages` | `ci:` |
-| 10 | Write README | `docs/readme` | `docs:` |
+| 6 | Add HTML and CSS linting | `ci/lint` | `ci:` |
+| 7 | Style the table | `style/table-layout` | `style:` |
+| 8 | Make the table responsive | `style/responsive-table` | `style:` |
+| 9 | Accessibility check and fixes | `fix/accessibility` | `fix:` |
+| 10 | Deploy to GitHub Pages | `ci/deploy-pages` | `ci:` |
+| 11 | Write README | `docs/readme` | `docs:` |
