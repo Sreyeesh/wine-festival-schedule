@@ -63,14 +63,14 @@ The reference puts `<h1>`, `<h2>` and `<h3>` headings inside table cells and use
 
 ### Codecademy requirements
 
-- [ ] Starter code added (header, container, footer)
-- [ ] Schedule built as an HTML table inside the `.container` element
+- [x] Starter code added (header, container, footer)
+- [x] Schedule built as an HTML table inside the `.container` element
 - [x] Table content matches the reference design
 - [ ] Styling matches the reference design
 
 ### Portfolio extras
 
-- [ ] Table uses `<caption>`, `<thead>`, `<tbody>`, and `scope` on header cells
+- [x] Table uses `<caption>`, `<thead>`, `<tbody>`, and `scope` on header cells
 - [ ] Heading levels are in order (no skipped levels)
 - [ ] Page passes HTML validation
 - [ ] Table is readable on a phone screen
