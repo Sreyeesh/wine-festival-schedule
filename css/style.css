@@ -112,9 +112,16 @@ caption {
 
 th,
 td {
-  padding: var(--space-s) var(--space-m);
+  padding: var(--space-s);
   text-align: left;
   vertical-align: top;
+}
+
+@media (width >= 30em) {
+  th,
+  td {
+    padding: var(--space-s) var(--space-m);
+  }
 }
 
 thead th {
@@ -131,7 +138,6 @@ tbody tr:nth-child(even) {
 }
 
 tbody th {
-  width: 7.5rem;
   color: var(--color-wine);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
