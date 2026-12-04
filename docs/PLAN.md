@@ -72,12 +72,46 @@ We also go further than the reference:
 
 ## Design decisions
 
-To be filled in during the styling task (task 9), so the README can explain the design.
+Decided in the styling task (task 9). The values live as custom properties at the top of `css/style.css`.
 
-- **Colours:** _not decided yet_. List each colour with its role (background, text, accent) and the contrast ratio of each text and background pair.
-- **Fonts:** _not decided yet_. Heading and body fonts, with fallbacks.
-- **Layout:** _not decided yet_. How the table looks on a phone and on a wide screen.
-- **Changes from the reference, and why:** _not decided yet_.
+### Colours
+
+A wine and cream palette, inspired by red wine and parchment labels.
+
+| Token | Colour | Role | Contrast |
+|-------|--------|------|----------|
+| `--color-bg` | `#faf6f1` cream | Page background, header text | — |
+| `--color-stripe` | `#f2e9df` | Alternate table rows, footer rule | — |
+| `--color-text` | `#2a1b1e` near-black | Body text | 15.3:1 on cream, 13.7:1 on stripe |
+| `--color-wine` | `#7a1f3d` wine red | Header band, caption, column headings, times, focus outline | 9.3:1 on cream, 8.4:1 on stripe; cream on wine 9.3:1 |
+| `--color-muted` | `#6b5458` | Footer text | 6.4:1 on cream |
+| `--color-gold` | `#b8894a` | Decorative rules only (header and column heading borders) | 2.9:1, so never used for text |
+
+Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
+
+### Fonts
+
+- **Headings and caption:** Playfair Display (600, 700), a high-contrast serif that feels like a wine label. Fallback: Georgia, Times New Roman, serif.
+- **Body and table:** Source Sans 3 (400, 600), a clear sans-serif for reading times and event names. Fallback: Segoe UI, system-ui, sans-serif.
+- Both load from Google Fonts with `display=swap`, so text shows in the fallback font while they load.
+
+### Layout
+
+- A full-width wine header band with a gold rule, then a single centred column up to `42rem` wide.
+- The table fills the column (`width: 100%`), with no fixed column widths except the time column (`7.5rem`, no wrapping), so it fits a phone without sideways scrolling.
+- Rows are separated by alternate shading, not lines. Column headings are small uppercase text with a gold underline.
+- The title scales with the screen (`clamp(1.75rem, 6vw, 2.75rem)`).
+- Checking and tuning on real phone widths is task 10.
+
+### Changes from the reference, and why
+
+| Reference | This design | Why |
+|-----------|-------------|-----|
+| Dark navy background, brown borders | Cream background, wine and gold accents | Fits a wine festival, and gives much stronger text contrast |
+| Oswald, everything in uppercase | Playfair Display headings, Source Sans 3 body, uppercase only for column headings | Uppercase body text is harder to read; the serif adds character |
+| Fixed 150px and 300px columns | Fluid table in a centred column | The reference is wider than a phone |
+| White title bar made from a `<th colspan="2">` with a heading inside | Styled `<caption>` | Keeps the table semantic and the heading order correct |
+| Brown cell borders | Alternate row shading | Lighter look, still easy to follow a row |
 
 ## Requirements
 
@@ -86,14 +120,14 @@ To be filled in during the styling task (task 9), so the README can explain the 
 - [x] Starter code added (header, container, footer)
 - [x] Schedule built as an HTML table inside the `.container` element
 - [x] Table content matches the reference design
-- [ ] Page is styled (with an original design, see "Design decisions")
+- [x] Page is styled (with an original design, see "Design decisions")
 
 ### Portfolio extras
 
 - [ ] Each event shows its location
 - [ ] Festival details section above the schedule
-- [ ] Design decisions are recorded in this plan
-- [ ] Text colour contrast meets WCAG AA (at least 4.5:1 for normal text)
+- [x] Design decisions are recorded in this plan
+- [x] Text colour contrast meets WCAG AA (at least 4.5:1 for normal text)
 - [x] Table uses `<caption>`, `<thead>`, `<tbody>`, and `scope` on header cells
 - [ ] Heading levels are in order (no skipped levels)
 - [ ] Page passes HTML validation
