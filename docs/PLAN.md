@@ -99,10 +99,11 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 ### Layout
 
 - A full-width wine header band with a gold rule, then a single centred column up to `42rem` wide.
-- The table fills the column (`width: 100%`), with no fixed column widths except the time column (`7.5rem`, no wrapping), so it fits a phone without sideways scrolling.
+- The table fills the column (`width: 100%`) with no fixed column widths. Times never wrap; event and location names wrap when space is tight.
 - Rows are separated by alternate shading, not lines. Column headings are small uppercase text with a gold underline.
 - The title scales with the screen (`clamp(1.75rem, 6vw, 2.75rem)`).
-- Checking and tuning on real phone widths is task 10.
+- Phone first: table cells have `0.5rem` padding on all sides, and get `1rem` side padding from `30em` (480px) up. The festival facts sit side by side when there is room and stack on narrow screens.
+- Checked with no sideways scrolling at 320, 360, 375, 414, 768 and 1280px wide (task 10).
 
 ### Changes from the reference, and why
 
@@ -134,7 +135,7 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 - [x] Table uses `<caption>`, `<thead>`, `<tbody>`, and `scope` on header cells
 - [ ] Heading levels are in order (no skipped levels)
 - [ ] Page passes HTML validation
-- [ ] Table is readable on a phone screen
+- [x] Table is readable on a phone screen
 - [ ] Page can be used with a keyboard only
 - [ ] Lighthouse accessibility score of 90 or higher
 
