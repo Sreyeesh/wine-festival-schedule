@@ -25,6 +25,7 @@ Build a responsive web page that shows the schedule for the Annual Aguillar Fami
 - Accessibility basics (keyboard and screen reader friendly)
 - Automated checks on every pull request
 - Live site on GitHub Pages
+- Finishing touches for sharing: a meta description, a favicon, and Open Graph tags so links show a preview card
 
 ### Out of scope (for now)
 
@@ -126,6 +127,8 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 
 - [ ] Each event shows its location
 - [ ] Festival details section above the schedule
+- [ ] Page has a meta description and a favicon
+- [ ] Shared links show a preview (Open Graph title, description, image and URL)
 - [x] Design decisions are recorded in this plan
 - [x] Text colour contrast meets WCAG AA (at least 4.5:1 for normal text)
 - [x] Table uses `<caption>`, `<thead>`, `<tbody>`, and `scope` on header cells
@@ -146,7 +149,7 @@ Every text pair passes WCAG AA (4.5:1), and most pass AAA (7:1).
 ## Definition of Done
 
 - [ ] All requirements above are checked off
-- [ ] CI passes on `main`
+- [x] CI passes on `main`
 - [x] `main` is protected by a ruleset
 - [ ] Site is live on GitHub Pages
 - [ ] README has a screenshot, the live link, the reference design next to the final design with the reasons for the changes, and a short summary of what was built and learned
@@ -164,9 +167,9 @@ Each task becomes a GitHub issue and one short-lived branch.
 | 5 | Add schedule data | `feat/schedule-rows` | `feat:` |
 | 6 | Add HTML and CSS linting | `ci/lint` | `ci:` |
 | 7 | Add a Location column | `feat/location-column` | `feat:` |
-| 8 | Add a festival details section | `feat/festival-details` | `feat:` |
+| 8 | Add a festival details section, meta description and favicon | `feat/festival-details` | `feat:` |
 | 9 | Design and style the page | `style/table-layout` | `style:` |
 | 10 | Make the table responsive | `style/responsive-table` | `style:` |
 | 11 | Accessibility check and fixes | `fix/accessibility` | `fix:` |
-| 12 | Deploy to GitHub Pages | `ci/deploy-pages` | `ci:` |
+| 12 | Deploy to GitHub Pages and add Open Graph tags | `ci/deploy-pages` | `ci:` |
 | 13 | Write README | `docs/readme` | `docs:` |
