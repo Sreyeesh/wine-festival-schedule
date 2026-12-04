@@ -65,7 +65,7 @@ The reference puts `<h1>`, `<h2>` and `<h3>` headings inside table cells and use
 
 - [ ] Starter code added (header, container, footer)
 - [ ] Schedule built as an HTML table inside the `.container` element
-- [ ] Table content matches the reference design
+- [x] Table content matches the reference design
 - [ ] Styling matches the reference design
 
 ### Portfolio extras
