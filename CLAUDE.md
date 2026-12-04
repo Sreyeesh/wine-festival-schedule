@@ -21,7 +21,7 @@ To view the page, open `index.html` in a browser or serve the folder (for exampl
 - The schedule is a semantic HTML `<table>` inside the `.container` element from the Codecademy starter code.
 - Use `<caption>`, `<thead>`, `<tbody>`, and `<th scope="col|row">` on header cells.
 - Keep heading levels in order with none skipped.
-- Content and styling should match the Codecademy reference design. Record what the design shows in the "Reference design notes" section of `docs/PLAN.md`.
+- Content comes from the Codecademy brief, plus a Location column and a festival details section. The visual design is original: the Codecademy reference (recorded under "Reference design notes" in `docs/PLAN.md`) is a starting point, not a target. Record design choices under "Design decisions" in `docs/PLAN.md`.
 - The page must pass HTML validation, work with a keyboard only, be readable on a phone, and score 90 or higher for accessibility in Lighthouse.
 - Out of scope: filtering or sorting, booking or sign-up forms, and any backend.
 

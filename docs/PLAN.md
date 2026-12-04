@@ -10,15 +10,18 @@ Build a responsive web page that shows the schedule for the Annual Aguillar Fami
 - **Users:** Festival attendees
 - **Source:** Codecademy, Web Development Foundations, "Wine Festival Schedule" project
 - **Reference design:** The Codecademy preview page (linked from the project brief)
+- **Portfolio angle:** the content comes from the brief, but the visual design is original. The reference is a starting point, not a target, and the README shows how the final design differs from it and why.
 
 ## Scope
 
 ### In scope
 
 - Schedule displayed as a semantic HTML table
-- Page header and footer from the Codecademy starter code
-- Styling that matches the reference design
-- Layout that is readable on phones
+- A Location column, so the table shows where each event happens, not only what and when
+- A short festival details section above the schedule (for example the date, the venue, and a line about the Aguillar family)
+- Page header and footer, based on the Codecademy starter code
+- An original visual design (own colours and fonts), recorded under "Design decisions"
+- Layout designed for phones first, then wider screens
 - Accessibility basics (keyboard and screen reader friendly)
 - Automated checks on every pull request
 - Live site on GitHub Pages
@@ -30,6 +33,8 @@ Build a responsive web page that shows the schedule for the Annual Aguillar Fami
 - Backend, database, or user accounts
 
 ## Reference design notes
+
+What the Codecademy reference shows. This is the starting point; the final design is described under "Design decisions".
 
 From the preview page: https://content.codecademy.com/courses/learn-html-tables/index.html
 
@@ -56,8 +61,23 @@ The reference puts `<h1>`, `<h2>` and `<h3>` headings inside table cells and use
 
 - `<caption>` for "Wine Festival Schedule", styled to look like the white title bar
 - `<th scope="col">` for Time and Event, with no headings inside cells
-- plain text in `<td>` cells, styled with CSS to look like the reference
+- plain text in `<td>` cells, styled with CSS
 - links or plain text in the footer instead of `<h3>` headings
+
+We also go further than the reference:
+
+- an original visual design instead of the reference colours and fonts
+- a Location column and a festival details section, which the reference doesn't have
+- a layout that works on phones, which the reference doesn't
+
+## Design decisions
+
+To be filled in during the styling task (task 9), so the README can explain the design.
+
+- **Colours:** _not decided yet_. List each colour with its role (background, text, accent) and the contrast ratio of each text and background pair.
+- **Fonts:** _not decided yet_. Heading and body fonts, with fallbacks.
+- **Layout:** _not decided yet_. How the table looks on a phone and on a wide screen.
+- **Changes from the reference, and why:** _not decided yet_.
 
 ## Requirements
 
@@ -66,10 +86,14 @@ The reference puts `<h1>`, `<h2>` and `<h3>` headings inside table cells and use
 - [x] Starter code added (header, container, footer)
 - [x] Schedule built as an HTML table inside the `.container` element
 - [x] Table content matches the reference design
-- [ ] Styling matches the reference design
+- [ ] Page is styled (with an original design, see "Design decisions")
 
 ### Portfolio extras
 
+- [ ] Each event shows its location
+- [ ] Festival details section above the schedule
+- [ ] Design decisions are recorded in this plan
+- [ ] Text colour contrast meets WCAG AA (at least 4.5:1 for normal text)
 - [x] Table uses `<caption>`, `<thead>`, `<tbody>`, and `scope` on header cells
 - [ ] Heading levels are in order (no skipped levels)
 - [ ] Page passes HTML validation
@@ -89,9 +113,9 @@ The reference puts `<h1>`, `<h2>` and `<h3>` headings inside table cells and use
 
 - [ ] All requirements above are checked off
 - [ ] CI passes on `main`
-- [ ] `main` is protected by a ruleset
+- [x] `main` is protected by a ruleset
 - [ ] Site is live on GitHub Pages
-- [ ] README has a screenshot, the live link, and a short summary of what was built and learned
+- [ ] README has a screenshot, the live link, the reference design next to the final design with the reasons for the changes, and a short summary of what was built and learned
 
 ## Tasks
 
@@ -105,8 +129,10 @@ Each task becomes a GitHub issue and one short-lived branch.
 | 4 | Build table structure | `feat/schedule-table` | `feat:` |
 | 5 | Add schedule data | `feat/schedule-rows` | `feat:` |
 | 6 | Add HTML and CSS linting | `ci/lint` | `ci:` |
-| 7 | Style the table | `style/table-layout` | `style:` |
-| 8 | Make the table responsive | `style/responsive-table` | `style:` |
-| 9 | Accessibility check and fixes | `fix/accessibility` | `fix:` |
-| 10 | Deploy to GitHub Pages | `ci/deploy-pages` | `ci:` |
-| 11 | Write README | `docs/readme` | `docs:` |
+| 7 | Add a Location column | `feat/location-column` | `feat:` |
+| 8 | Add a festival details section | `feat/festival-details` | `feat:` |
+| 9 | Design and style the page | `style/table-layout` | `style:` |
+| 10 | Make the table responsive | `style/responsive-table` | `style:` |
+| 11 | Accessibility check and fixes | `fix/accessibility` | `fix:` |
+| 12 | Deploy to GitHub Pages | `ci/deploy-pages` | `ci:` |
+| 13 | Write README | `docs/readme` | `docs:` |
